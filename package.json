@@ -1,0 +1,8 @@
+{
+  "name": "biblioteca",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/biblioteca.test.js && node tests/fluxoCompleto.test.js && node tests/erros.test.js"
+  }
+}
